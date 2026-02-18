@@ -1,0 +1,38 @@
+body {
+
+    background-color:  rgb(18, 125, 187);
+}
+
+
+.confirm {
+border-radius: 10px;
+      background-color:rgb(63, 167, 228); 
+    margin-top: 5%;
+    
+    text-align: center;
+    
+   
+    width: 600px;
+margin-left: 28%;
+padding-top: 20px;
+padding-bottom: 20px;
+
+}
+
+.confirm .links-confirm {
+margin-top: 10px;
+   display: flex;
+   justify-content: space-evenly;
+    
+}
+
+.confirm .links-confirm a {
+
+    color: black;
+    text-decoration: none;
+}
+
+.confirm .links-confirm a:hover {
+
+    text-decoration: none;
+}

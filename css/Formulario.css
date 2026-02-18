@@ -1,0 +1,224 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: linear-gradient(to right, rgb(20, 147, 220), rgb(17, 54, 71));
+margin: 0 0 0 0;
+padding-bottom: 5%;
+}
+
+/*INICIO NAVBAR*/
+
+.navbar {
+  background-color:rgb(63, 167, 228); 
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  height: 50px;
+  margin-top: -4%;
+  z-index: 2;
+  
+}
+
+.navbar a {
+
+
+margin-top: 10px;
+    font-size: 30px;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+
+}
+
+.logo {
+  font-size: 24px;
+  
+}
+
+.nav-links-desktop {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav-links-desktop li {
+  padding: 0 15px;
+}
+
+/*FIM NAVBAR*/
+
+
+
+
+
+  .box {
+<<<<<<< HEAD
+
+=======
+    margin-top: 13%;
+>>>>>>> 96903ccf871612a0e52c837914a0b8e664a48058
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 12px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    border-radius: 15px;
+    width: 22%;
+    margin-bottom: 5%;
+}
+
+fieldset{
+    border: 3px solid dodgerblue;
+}
+
+legend {
+   
+    border: 1px solid dodgerblue;
+    padding: 5px;
+    text-align: center;
+    background-color: dodgerblue;
+    border-radius: 5px;
+}
+
+.inputBox {
+
+    position: relative;
+}
+
+.inputUser {
+
+    background: none;
+    border: none;
+    border-bottom: 1px solid white;
+    outline: none; /*tira a borda que aprece quando o elemento é clicado*/
+    color: white;
+    
+    width: 100%;
+    
+}
+
+.labelInput{
+
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    pointer-events: none;
+    
+}
+
+.inputUser:focus ~ .labelInput, /*quando um elemento for clicado, o elemento depois do acento ~ recebe as propriedades*/
+.inputUser:valid ~ .labelInput {
+
+    top: -20px;
+    font-size: 12px;
+    color: dodgerblue;
+
+}
+
+#data_nascimento {
+
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    outline: none;
+    
+}
+
+#submit {
+    background-image: linear-gradient(to right,rgb(0, 92, 197), rgb(90, 20, 220));
+    width: 100%;
+    width: 100%;
+    border: none;
+    
+    padding: 5px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    
+}
+
+#update {
+    background-image: linear-gradient(to right,rgb(0, 92, 197), rgb(90, 20, 220));
+    width: 100%;
+    width: 100%;
+    border: none;
+    
+    padding: 5px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    
+}
+
+#submit:hover{
+    background-image: linear-gradient(to right,rgb(0, 80, 172), rgb(80, 19, 195));
+}
+
+/* Container da mensagem */
+.container-alert {
+    width: 100%;
+    display: flex;
+       align-items: center;
+    justify-content: center;
+ 
+    margin-top: 20px;
+}
+
+/* Caixa do alerta */
+.alert-success {
+    width: 100%;
+    max-width: 500px;     /* largura boa */
+    height: 40px;     /* altura boa */
+    padding: 15px 45px 15px 20px;
+    
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 500;
+display: flex;
+align-items: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.alert-success p {
+
+font-size: 20px;
+    margin-left: 15%;
+   
+}
+
+.btn-close {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #0f5132;
+}
+
+/* X do botão */
+.btn-close::after {
+    content: "×";
+    font-size: 30px;
+   
+}
+
+
+.btn-close:hover {
+    color: #000;
+}
